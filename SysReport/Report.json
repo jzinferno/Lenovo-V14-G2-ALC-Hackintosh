@@ -1,0 +1,474 @@
+{
+    "Motherboard": {
+        "Name": "LENOVO LNVNB161216",
+        "Chipset": "AMD",
+        "Platform": "Laptop"
+    },
+    "BIOS": {
+        "Version": "GLCN68WW",
+        "Release Date": "2025-03-19",
+        "System Type": "x64-based",
+        "Firmware Type": "UEFI",
+        "Secure Boot": "Disabled"
+    },
+    "CPU": {
+        "Manufacturer": "AMD",
+        "Processor Name": "AMD Ryzen 5 5500U",
+        "Codename": "Lucienne",
+        "Core Count": "06",
+        "CPU Count": "01",
+        "SIMD Features": "SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, SSE4a, AVX, AVX2"
+    },
+    "GPU": {
+        "AMD Radeon(TM) Graphics": {
+            "Manufacturer": "AMD",
+            "Codename": "Lucienne",
+            "Device ID": "1002-164C",
+            "Device Type": "Integrated GPU",
+            "Subsystem ID": "3F9517AA",
+            "PCI Path": "PciRoot(0x0)/Pci(0x8,0x1)/Pci(0x0,0x0)",
+            "ACPI Path": "\\_SB.PCI0.GP17.VGA_",
+            "Resizable BAR": "Disabled"
+        }
+    },
+    "Monitor": {
+        "LEN9021": {
+            "Connector Type": "Internal",
+            "Resolution": "1920x1080",
+            "Connected GPU": "AMD Radeon(TM) Graphics"
+        }
+    },
+    "Network": {
+        "Realtek PCIe GbE Family Controller": {
+            "Bus Type": "PCI",
+            "Device ID": "10EC-8168",
+            "Subsystem ID": "390217AA",
+            "PCI Path": "PciRoot(0x0)/Pci(0x2,0x1)/Pci(0x0,0x0)",
+            "ACPI Path": "\\_SB.PCI0.GPP3.RTL8"
+        },
+        "Intel(R) Wi-Fi 6 AX200 160MHz": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-2723",
+            "Subsystem ID": "00848086",
+            "PCI Path": "PciRoot(0x0)/Pci(0x2,0x2)/Pci(0x0,0x0)",
+            "ACPI Path": "\\_SB.PCI0.GPP4.WL00"
+        }
+    },
+    "Sound": {
+        "AMD High Definition Audio Device": {
+            "Bus Type": "HDAUDIO",
+            "Device ID": "1002-AA01",
+            "Subsystem ID": "00AA0100",
+            "Controller Device ID": "1002-1637"
+        },
+        "Realtek(R) Audio": {
+            "Bus Type": "HDAUDIO",
+            "Device ID": "10EC-0257",
+            "Subsystem ID": "17AA38BE",
+            "Audio Endpoints": [
+                "\u041d\u0430\u0431\u043e\u0440 \u043c\u0438\u043a\u0440\u043e\u0444\u043e\u043d\u043e\u0432",
+                "\u0414\u0438\u043d\u0430\u043c\u0438\u043a\u0438"
+            ],
+            "Controller Device ID": "1022-15E3"
+        }
+    },
+    "USB Controllers": {
+        "\u0420\u0430\u0441\u0448\u0438\u0440\u044f\u0435\u043c\u044b\u0439 \u0445\u043e\u0441\u0442-\u043a\u043e\u043d\u0442\u0440\u043e\u043b\u043b\u0435\u0440 AMD USB 3.10 \u2014 1.10 (\u041c\u0430\u0439\u043a\u0440\u043e\u0441\u043e\u0444\u0442)": {
+            "Bus Type": "PCI",
+            "Device ID": "1022-1639",
+            "Subsystem ID": "16391022",
+            "PCI Path": "PciRoot(0x0)/Pci(0x8,0x1)/Pci(0x0,0x3)",
+            "ACPI Path": "\\_SB.PCI0.GP17.XHC0"
+        },
+        "\u0420\u0430\u0441\u0448\u0438\u0440\u044f\u0435\u043c\u044b\u0439 \u0445\u043e\u0441\u0442-\u043a\u043e\u043d\u0442\u0440\u043e\u043b\u043b\u0435\u0440 AMD USB 3.10 \u2014 1.10 (\u041c\u0430\u0439\u043a\u0440\u043e\u0441\u043e\u0444\u0442)_#1": {
+            "Bus Type": "PCI",
+            "Device ID": "1022-1639",
+            "Subsystem ID": "16391022",
+            "PCI Path": "PciRoot(0x0)/Pci(0x8,0x1)/Pci(0x0,0x4)",
+            "ACPI Path": "\\_SB.PCI0.GP17.XHC1"
+        }
+    },
+    "Input": {
+        "HID-\u0441\u043e\u0432\u043c\u0435\u0441\u0442\u0438\u043c\u043e\u0435 \u0443\u0441\u0442\u0440\u043e\u0439\u0441\u0442\u0432\u043e, \u043e\u043f\u0440\u0435\u0434\u0435\u043b\u0435\u043d\u043d\u043e\u0435 \u043f\u043e\u0441\u0442\u0430\u0432\u0449\u0438\u043a\u043e\u043c": {
+            "Bus Type": "ACPI",
+            "Device": "ELAN06FA",
+            "Device Type": "\u0423\u0441\u0442\u0440\u043e\u0439\u0441\u0442\u0432\u043e HID \u043d\u0430 \u0448\u0438\u043d\u0435 I2C"
+        },
+        "\u0421\u0442\u0430\u043d\u0434\u0430\u0440\u0442\u043d\u0430\u044f \u043a\u043b\u0430\u0432\u0438\u0430\u0442\u0443\u0440\u0430 PS/2": {
+            "Bus Type": "ACPI",
+            "Device": "FUJ7401",
+            "Device Type": "PS/2"
+        }
+    },
+    "Storage Controllers": {
+        "FCH SATA Controller [AHCI mode]": {
+            "Bus Type": "PCI",
+            "Device ID": "1022-7901",
+            "Subsystem ID": "79011022",
+            "PCI Path": "PciRoot(0x0)/Pci(0x8,0x2)/Pci(0x0,0x0)",
+            "ACPI Path": "\\_SB.PCI0.GP18.SATA"
+        },
+        "FCH SATA Controller [AHCI mode]_#1": {
+            "Bus Type": "PCI",
+            "Device ID": "1022-7901",
+            "Subsystem ID": "79011022",
+            "PCI Path": "PciRoot(0x0)/Pci(0x8,0x2)/Pci(0x0,0x1)",
+            "ACPI Path": "\\_SB.PCI0.GP18.SAT1"
+        },
+        "PC SN530 NVMe SSD (DRAM-less)": {
+            "Bus Type": "PCI",
+            "Device ID": "15B7-5008",
+            "Subsystem ID": "500815B7",
+            "PCI Path": "PciRoot(0x0)/Pci(0x2,0x4)/Pci(0x0,0x0)",
+            "Disk Drives": [
+                "WDC PC SN530 SDBPMPZ-512G-1101"
+            ]
+        }
+    },
+    "Bluetooth": {
+        "Intel(R) Wireless Bluetooth(R)": {
+            "Bus Type": "USB",
+            "Device ID": "8087-0029"
+        }
+    },
+    "System Devices": {
+        "\u0420\u0435\u0441\u0443\u0440\u0441\u044b \u0441\u0438\u0441\u0442\u0435\u043c\u043d\u043e\u0439 \u043f\u043b\u0430\u0442\u044b": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C02",
+            "ACPI Path": "\\_SB.PCI0.LPC0.SYSR"
+        },
+        "\u0412\u0441\u0442\u0440\u043e\u0435\u043d\u043d\u044b\u0439 \u043a\u043e\u043d\u0442\u0440\u043e\u043b\u043b\u0435\u0440 Microsoft, \u0441\u043e\u043e\u0442\u0432\u0435\u0442\u0441\u0442\u0432\u0443\u044e\u0449\u0438\u0439 \u0441\u0442\u0430\u043d\u0434\u0430\u0440\u0442\u0443 ACPI": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C09",
+            "ACPI Path": "\\_SB.PCI0.LPC0.EC0_"
+        },
+        "Lenovo Fn and function keys": {
+            "Bus Type": "ACPI",
+            "Device": "LHK2019",
+            "ACPI Path": "\\_SB.HKDV"
+        },
+        "\u041a\u043e\u043d\u0442\u0440\u043e\u043b\u043b\u0435\u0440 High Definition Audio (Microsoft)": {
+            "Bus Type": "PCI",
+            "Device ID": "1002-1637",
+            "Subsystem ID": "380217AA",
+            "PCI Path": "PciRoot(0x0)/Pci(0x8,0x1)/Pci(0x0,0x1)",
+            "ACPI Path": "\\_SB.PCI0.GP17.HDAU"
+        },
+        "\u0421\u0442\u0430\u043d\u0434\u0430\u0440\u0442\u043d\u044b\u0439 \u0433\u043b\u0430\u0432\u043d\u044b\u0439 \u043c\u043e\u0441\u0442 PCI \u2014 \u0426\u041f": {
+            "Bus Type": "PCI",
+            "Device ID": "1022-144C",
+            "Subsystem ID": "00000000",
+            "PCI Path": "PciRoot(0x0)/Pci(0x18,0x4)",
+            "ACPI Path": "\\_SB.PCI0.P184"
+        },
+        "\u0414\u0438\u0441\u043f\u0435\u0442\u0447\u0435\u0440 \u0442\u043e\u043c\u043e\u0432": {
+            "Bus Type": "ROOT",
+            "Device": "VOLMGR"
+        },
+        "\u0421\u0442\u0430\u043d\u0434\u0430\u0440\u0442\u043d\u044b\u0439 \u043c\u043e\u0441\u0442 PCI \u2014 ISA": {
+            "Bus Type": "PCI",
+            "Device ID": "1022-790E",
+            "Subsystem ID": "384117AA",
+            "PCI Path": "PciRoot(0x0)/Pci(0x14,0x3)",
+            "ACPI Path": "\\_SB.PCI0.LPC0"
+        },
+        "\u0411\u0430\u0437\u043e\u0432\u044b\u0439 \u0432\u0438\u0434\u0435\u043e\u0434\u0440\u0430\u0439\u0432\u0435\u0440 (\u041c\u0430\u0439\u043a\u0440\u043e\u0441\u043e\u0444\u0442)": {
+            "Bus Type": "ROOT",
+            "Device": "BASICDISPLAY"
+        },
+        "\u0421\u0442\u0430\u043d\u0434\u0430\u0440\u0442\u043d\u044b\u0439 \u0433\u043b\u0430\u0432\u043d\u044b\u0439 \u043c\u043e\u0441\u0442 PCI \u2014 \u0426\u041f_#1": {
+            "Bus Type": "PCI",
+            "Device ID": "1022-1448",
+            "Subsystem ID": "00000000",
+            "PCI Path": "PciRoot(0x0)/Pci(0x18,0x0)",
+            "ACPI Path": "\\_SB.PCI0.P180"
+        },
+        "\u0410\u0440\u0438\u0444\u043c\u0435\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0439 \u0441\u043e\u043f\u0440\u043e\u0446\u0435\u0441\u0441\u043e\u0440": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C04",
+            "ACPI Path": "\\_SB.PCI0.LPC0.MATH"
+        },
+        "AMD GPIO Controller": {
+            "Bus Type": "ACPI",
+            "Device": "AMDI0030",
+            "ACPI Path": "\\_SB.GPIO"
+        },
+        "AMD Audio CoProcessor": {
+            "Bus Type": "PCI",
+            "Device ID": "1022-15E2",
+            "Subsystem ID": "382917AA",
+            "PCI Path": "PciRoot(0x0)/Pci(0x8,0x1)/Pci(0x0,0x5)",
+            "ACPI Path": "\\_SB.PCI0.GP17.ACP_"
+        },
+        "\u0423\u0441\u0442\u0440\u043e\u0439\u0441\u0442\u0432\u043e \u043a\u043e\u043d\u0442\u0435\u0439\u043d\u0435\u0440\u0430 \u043f\u0440\u043e\u0446\u0435\u0441\u0441\u043e\u0440\u0430 ACPI": {
+            "Bus Type": "ACPI",
+            "Device": "ACPI0010",
+            "ACPI Path": "\\_SB.PLTF"
+        },
+        "\u0418\u043d\u0442\u0435\u0440\u0444\u0435\u0439\u0441 \u0443\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u044f \u0434\u043b\u044f ACPI Microsoft Windows": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C14",
+            "ACPI Path": "\\_SB.WMI4"
+        },
+        "\u0414\u0440\u0430\u0439\u0432\u0435\u0440 \u0438\u043d\u0444\u0440\u0430\u0441\u0442\u0440\u0443\u043a\u0442\u0443\u0440\u044b \u0432\u0438\u0440\u0442\u0443\u0430\u043b\u0438\u0437\u0430\u0446\u0438\u0438 Microsoft Hyper-V": {
+            "Bus Type": "ROOT",
+            "Device": "VID"
+        },
+        "\u041f\u0435\u0440\u0435\u0447\u0438\u0441\u043b\u0438\u0442\u0435\u043b\u044c \u043a\u043e\u043c\u043f\u043e\u0437\u0438\u0442\u043d\u043e\u0439 \u0448\u0438\u043d\u044b": {
+            "Bus Type": "ROOT",
+            "Device": "COMPOSITEBUS"
+        },
+        "\u041f\u0435\u0440\u0435\u0447\u0438\u0441\u043b\u0438\u0442\u0435\u043b\u044c \u0432\u0438\u0440\u0442\u0443\u0430\u043b\u044c\u043d\u044b\u0445 \u0434\u0438\u0441\u043a\u043e\u0432 (\u041c\u0430\u0439\u043a\u0440\u043e\u0441\u043e\u0444\u0442)": {
+            "Bus Type": "ROOT",
+            "Device": "VDRVROOT"
+        },
+        "\u0421\u0438\u0441\u0442\u0435\u043c\u043d\u044b\u0439 \u0442\u0430\u0439\u043c\u0435\u0440": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0100",
+            "ACPI Path": "\\_SB.PCI0.LPC0.TIME"
+        },
+        "Lenovo Notebook ITS Driver": {
+            "Bus Type": "ACPI",
+            "Device": "IDEA2004",
+            "ACPI Path": "\\_SB.PCI0.LPC0.EC0_.ITSD"
+        },
+        "\u0421\u0442\u0430\u043d\u0434\u0430\u0440\u0442\u043d\u044b\u0439 \u0433\u043b\u0430\u0432\u043d\u044b\u0439 \u043c\u043e\u0441\u0442 PCI \u2014 \u0426\u041f_#2": {
+            "Bus Type": "PCI",
+            "Device ID": "1022-144E",
+            "Subsystem ID": "00000000",
+            "PCI Path": "PciRoot(0x0)/Pci(0x18,0x6)",
+            "ACPI Path": "\\_SB.PCI0.P186"
+        },
+        "\u041a\u0440\u044b\u0448\u043a\u0430 ACPI": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C0D",
+            "ACPI Path": "\\_SB.LID_"
+        },
+        "\u0418\u043d\u0442\u0435\u0440\u0444\u0435\u0439\u0441 \u0443\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u044f \u0434\u043b\u044f ACPI Microsoft Windows_#1": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C14",
+            "ACPI Path": "\\_SB.WMIU"
+        },
+        "\u0421\u0442\u0430\u043d\u0434\u0430\u0440\u0442\u043d\u044b\u0439 \u0433\u043b\u0430\u0432\u043d\u044b\u0439 \u043c\u043e\u0441\u0442 PCI \u2014 \u0426\u041f_#3": {
+            "Bus Type": "PCI",
+            "Device ID": "1022-1632",
+            "Subsystem ID": "00000000",
+            "PCI Path": "PciRoot(0x0)/Pci(0x1,0x0)",
+            "ACPI Path": "\\_SB.PCI0.P010"
+        },
+        "\u0421\u0442\u0430\u043d\u0434\u0430\u0440\u0442\u043d\u044b\u0439 \u0433\u043b\u0430\u0432\u043d\u044b\u0439 \u043c\u043e\u0441\u0442 PCI \u2014 \u0426\u041f_#4": {
+            "Bus Type": "PCI",
+            "Device ID": "1022-1632",
+            "Subsystem ID": "00000000",
+            "PCI Path": "PciRoot(0x0)/Pci(0x2,0x0)",
+            "ACPI Path": "\\_SB.PCI0.P020"
+        },
+        "\u0421\u0442\u0430\u043d\u0434\u0430\u0440\u0442\u043d\u044b\u0439 \u0433\u043b\u0430\u0432\u043d\u044b\u0439 \u043c\u043e\u0441\u0442 PCI \u2014 \u0426\u041f_#5": {
+            "Bus Type": "PCI",
+            "Device ID": "1022-1632",
+            "Subsystem ID": "00000000",
+            "PCI Path": "PciRoot(0x0)/Pci(0x8,0x0)",
+            "ACPI Path": "\\_SB.PCI0.P080"
+        },
+        "\u041f\u043e\u0440\u0442 PCI Express Root": {
+            "Bus Type": "PCI",
+            "Device ID": "1022-1635",
+            "Subsystem ID": "16351022",
+            "PCI Path": "PciRoot(0x0)/Pci(0x8,0x1)",
+            "ACPI Path": "\\_SB.PCI0.GP17"
+        },
+        "\u041f\u043e\u0440\u0442 PCI Express Root_#1": {
+            "Bus Type": "PCI",
+            "Device ID": "1022-1635",
+            "Subsystem ID": "16351022",
+            "PCI Path": "PciRoot(0x0)/Pci(0x8,0x2)",
+            "ACPI Path": "\\_SB.PCI0.GP18"
+        },
+        "\u0412\u044b\u0441\u043e\u043a\u043e\u0442\u043e\u0447\u043d\u044b\u0439 \u0442\u0430\u0439\u043c\u0435\u0440 \u0441\u043e\u0431\u044b\u0442\u0438\u0439": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0103",
+            "ACPI Path": "\\_SB.PCI0.HPET"
+        },
+        "UMBus \u043f\u0435\u0440\u0435\u0447\u0438\u0441\u043b\u0438\u0442\u0435\u043b\u044c \u043a\u043e\u0440\u043d\u0435\u0432\u043e\u0439 \u0448\u0438\u043d\u044b": {
+            "Bus Type": "ROOT",
+            "Device": "UMBUS"
+        },
+        "\u0414\u0440\u0430\u0439\u0432\u0435\u0440 \u0432\u044b\u043d\u0435\u0441\u0435\u043d\u0438\u044f \u0440\u0435\u0448\u0435\u043d\u0438\u044f \u043f\u043e \u043e\u043f\u043b\u0430\u0442\u0435": {
+            "Bus Type": "ROOT",
+            "Device": "CAD"
+        },
+        "\u0421\u0442\u0430\u043d\u0434\u0430\u0440\u0442\u043d\u044b\u0439 \u0433\u043b\u0430\u0432\u043d\u044b\u0439 \u043c\u043e\u0441\u0442 PCI \u2014 \u0426\u041f_#6": {
+            "Bus Type": "PCI",
+            "Device ID": "1022-144B",
+            "Subsystem ID": "00000000",
+            "PCI Path": "PciRoot(0x0)/Pci(0x18,0x3)",
+            "ACPI Path": "\\_SB.PCI0.P183"
+        },
+        "\u0412\u0441\u0442\u0440\u043e\u0435\u043d\u043d\u044b\u0439 \u0434\u0438\u043d\u0430\u043c\u0438\u043a": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0800",
+            "ACPI Path": "\\_SB.PCI0.LPC0.SPKR"
+        },
+        "PCI Express Root Complex": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0A08",
+            "ACPI Path": "\\_SB.PCI0"
+        },
+        "Lenovo ACPI-Compliant Virtual Power Controller": {
+            "Bus Type": "ACPI",
+            "Device": "VPC2004",
+            "ACPI Path": "\\_SB.PCI0.LPC0.EC0_.VPC0"
+        },
+        "\u041f\u043e\u0440\u0442 PCI Express Root_#2": {
+            "Bus Type": "PCI",
+            "Device ID": "1022-1634",
+            "Subsystem ID": "14531022",
+            "PCI Path": "PciRoot(0x0)/Pci(0x2,0x1)",
+            "ACPI Path": "\\_SB.PCI0.GPP3"
+        },
+        "\u041f\u043e\u0440\u0442 PCI Express Root_#3": {
+            "Bus Type": "PCI",
+            "Device ID": "1022-1634",
+            "Subsystem ID": "14531022",
+            "PCI Path": "PciRoot(0x0)/Pci(0x2,0x2)",
+            "ACPI Path": "\\_SB.PCI0.GPP4"
+        },
+        "\u041f\u043e\u0440\u0442 PCI Express Root_#4": {
+            "Bus Type": "PCI",
+            "Device ID": "1022-1634",
+            "Subsystem ID": "14531022",
+            "PCI Path": "PciRoot(0x0)/Pci(0x2,0x4)",
+            "ACPI Path": "\\_SB.PCI0.GPP6"
+        },
+        "\u041a\u043d\u043e\u043f\u043a\u0430 \u043f\u0438\u0442\u0430\u043d\u0438\u044f ACPI": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C0C",
+            "ACPI Path": "\\_SB.PWRB"
+        },
+        "Microsoft ACPI-\u0441\u043e\u0432\u043c\u0435\u0441\u0442\u0438\u043c\u0430\u044f \u0441\u0438\u0441\u0442\u0435\u043c\u0430": {
+            "Bus Type": "ACPI_HAL",
+            "Device": "PNP0C08"
+        },
+        "\u0411\u0430\u0437\u043e\u0432\u044b\u0439 \u0434\u0440\u0430\u0439\u0432\u0435\u0440 \u043e\u0442\u0440\u0438\u0441\u043e\u0432\u043a\u0438 (\u041c\u0430\u0439\u043a\u0440\u043e\u0441\u043e\u0444\u0442)": {
+            "Bus Type": "ROOT",
+            "Device": "BASICRENDER"
+        },
+        "Microsoft UEFI-\u0441\u043e\u0432\u043c\u0435\u0441\u0442\u0438\u043c\u0430\u044f \u0441\u0438\u0441\u0442\u0435\u043c\u0430": {
+            "Bus Type": "ACPI_HAL",
+            "Device": "UEFI"
+        },
+        "\u041a\u043e\u043d\u0442\u0440\u043e\u043b\u043b\u0435\u0440 \u043f\u0440\u044f\u043c\u043e\u0433\u043e \u0434\u043e\u0441\u0442\u0443\u043f\u0430 \u043a \u043f\u0430\u043c\u044f\u0442\u0438": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0200",
+            "ACPI Path": "\\_SB.PCI0.LPC0.DMAC"
+        },
+        "\u0424\u0438\u043a\u0441\u0438\u0440\u043e\u0432\u0430\u043d\u043d\u0430\u044f \u0444\u0443\u043d\u043a\u0446\u0438\u043e\u043d\u0430\u043b\u044c\u043d\u0430\u044f \u043a\u043d\u043e\u043f\u043a\u0430 ACPI": {
+            "Bus Type": "ACPI",
+            "Device": "FIXEDBUTTON"
+        },
+        "CMOS \u0441\u0438\u0441\u0442\u0435\u043c\u044b \u0438 \u0447\u0430\u0441\u044b \u0440\u0435\u0430\u043b\u044c\u043d\u043e\u0433\u043e \u0432\u0440\u0435\u043c\u0435\u043d\u0438": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0B00",
+            "ACPI Path": "\\_SB.PCI0.LPC0.RTC_"
+        },
+        "\u0420\u0435\u0441\u0443\u0440\u0441\u044b \u0441\u0438\u0441\u0442\u0435\u043c\u043d\u043e\u0439 \u043f\u043b\u0430\u0442\u044b_#1": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C02",
+            "ACPI Path": "\\_SB.AWR0"
+        },
+        "\u0421\u0442\u0430\u043d\u0434\u0430\u0440\u0442\u043d\u044b\u0439 \u0433\u043b\u0430\u0432\u043d\u044b\u0439 \u043c\u043e\u0441\u0442 PCI \u2014 \u0426\u041f_#7": {
+            "Bus Type": "PCI",
+            "Device ID": "1022-144D",
+            "Subsystem ID": "00000000",
+            "PCI Path": "PciRoot(0x0)/Pci(0x18,0x5)",
+            "ACPI Path": "\\_SB.PCI0.P185"
+        },
+        "\u0421\u0438\u0441\u0442\u0435\u043c\u043d\u0430\u044f \u043f\u043b\u0430\u0442\u0430": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C01",
+            "ACPI Path": "\\_SB.PCI0.LPC0.MEM_"
+        },
+        "AMD IOMMU Device": {
+            "Bus Type": "PCI",
+            "Device ID": "1022-1449",
+            "Subsystem ID": "00000000",
+            "PCI Path": "PciRoot(0x0)/Pci(0x18,0x1)",
+            "ACPI Path": "\\_SB.PCI0.P181"
+        },
+        "\u041a\u043e\u043d\u0442\u0440\u043e\u043b\u043b\u0435\u0440 High Definition Audio (Microsoft)_#1": {
+            "Bus Type": "PCI",
+            "Device ID": "1022-15E3",
+            "Subsystem ID": "380517AA",
+            "PCI Path": "PciRoot(0x0)/Pci(0x8,0x1)/Pci(0x0,0x6)",
+            "ACPI Path": "\\_SB.PCI0.GP17.AZAL"
+        },
+        "\u041f\u0435\u0440\u0435\u0447\u0438\u0441\u043b\u0438\u0442\u0435\u043b\u044c \u0432\u0438\u0440\u0442\u0443\u0430\u043b\u044c\u043d\u044b\u0445 \u0441\u0435\u0442\u0435\u0432\u044b\u0445 \u0430\u0434\u0430\u043f\u0442\u0435\u0440\u043e\u0432 NDIS": {
+            "Bus Type": "ROOT",
+            "Device": "NDISVIRTUALBUS"
+        },
+        "AMD I2C Controller": {
+            "Bus Type": "ACPI",
+            "Device": "AMDI0010",
+            "ACPI Path": "\\_SB.I2CA"
+        },
+        "AMD I2C Controller_#1": {
+            "Bus Type": "ACPI",
+            "Device": "AMDI0010",
+            "ACPI Path": "\\_SB.I2CB"
+        },
+        "AMD I2C Controller_#2": {
+            "Bus Type": "ACPI",
+            "Device": "AMDI0010",
+            "ACPI Path": "\\_SB.I2CC"
+        },
+        "\u0421\u0442\u0430\u043d\u0434\u0430\u0440\u0442\u043d\u044b\u0439 \u0433\u043b\u0430\u0432\u043d\u044b\u0439 \u043c\u043e\u0441\u0442 PCI \u2014 \u0426\u041f_#8": {
+            "Bus Type": "PCI",
+            "Device ID": "1022-144A",
+            "Subsystem ID": "00000000",
+            "PCI Path": "PciRoot(0x0)/Pci(0x18,0x2)",
+            "ACPI Path": "\\_SB.PCI0.P182"
+        },
+        "\u0421\u0442\u0430\u043d\u0434\u0430\u0440\u0442\u043d\u044b\u0439 \u0433\u043b\u0430\u0432\u043d\u044b\u0439 \u043c\u043e\u0441\u0442 PCI \u2014 \u0426\u041f_#9": {
+            "Bus Type": "PCI",
+            "Device ID": "1022-1630",
+            "Subsystem ID": "16301022",
+            "PCI Path": "PciRoot(0x0)/Pci(0x0,0x0)"
+        },
+        "\u0414\u0440\u0430\u0439\u0432\u0435\u0440 Microsoft System Management BIOS": {
+            "Bus Type": "ROOT",
+            "Device": "MSSMBIOS"
+        },
+        "\u041f\u0435\u0440\u0435\u0447\u0438\u0441\u043b\u0438\u0442\u0435\u043b\u044c \u043f\u0440\u043e\u0433\u0440\u0430\u043c\u043c\u043d\u044b\u0445 \u0443\u0441\u0442\u0440\u043e\u0439\u0441\u0442\u0432 Plug and Play": {
+            "Bus Type": "ROOT",
+            "Device": "SYSTEM"
+        },
+        "\u0420\u0435\u0441\u0443\u0440\u0441\u044b \u0441\u0438\u0441\u0442\u0435\u043c\u043d\u043e\u0439 \u043f\u043b\u0430\u0442\u044b_#2": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C02",
+            "ACPI Path": "\\_SB.PCI0.MEMR"
+        },
+        "\u0428\u0438\u043d\u0430 \u043f\u0435\u0440\u0435\u043d\u0430\u043f\u0440\u0430\u0432\u0438\u0442\u0435\u043b\u044f \u0443\u0441\u0442\u0440\u043e\u0439\u0441\u0442\u0432 \u0443\u0434\u0430\u043b\u0435\u043d\u043d\u044b\u0445 \u0440\u0430\u0431\u043e\u0447\u0438\u0445 \u0441\u0442\u043e\u043b\u043e\u0432": {
+            "Bus Type": "ROOT",
+            "Device": "RDPBUS"
+        },
+        "\u041f\u0440\u043e\u0433\u0440\u0430\u043c\u043c\u0438\u0440\u0443\u0435\u043c\u044b\u0439 \u043a\u043e\u043d\u0442\u0440\u043e\u043b\u043b\u0435\u0440 \u043f\u0440\u0435\u0440\u044b\u0432\u0430\u043d\u0438\u0439": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0000",
+            "ACPI Path": "\\_SB.PCI0.LPC0.PIC_"
+        },
+        "\u0421\u0442\u0430\u043d\u0434\u0430\u0440\u0442\u043d\u044b\u0439 \u0433\u043b\u0430\u0432\u043d\u044b\u0439 \u043c\u043e\u0441\u0442 PCI \u2014 \u0426\u041f_#10": {
+            "Bus Type": "PCI",
+            "Device ID": "1022-144F",
+            "Subsystem ID": "00000000",
+            "PCI Path": "PciRoot(0x0)/Pci(0x18,0x7)",
+            "ACPI Path": "\\_SB.PCI0.P187"
+        },
+        "AMD SMBUS": {
+            "Bus Type": "PCI",
+            "Device ID": "1022-790B",
+            "Subsystem ID": "384317AA",
+            "PCI Path": "PciRoot(0x0)/Pci(0x14,0x0)",
+            "ACPI Path": "\\_SB.PCI0.SMB_"
+        }
+    }
+}
